@@ -4,6 +4,14 @@
 
 # Rigby2D integration for Pixi’VN
 
+<p align="left">
+  <a href="https://www.npmjs.com/package/@drincs/pixi-vn-rigby2d" rel="noopener noreferrer nofollow"><img src="https://img.shields.io/npm/v/@drincs/pixi-vn-rigby2d?label=version" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/@drincs/pixi-vn-rigby2d" rel="noopener noreferrer nofollow"><img src="https://img.shields.io/npm/dm/@drincs/pixi-vn-rigby2d" alt="npm downloads per month"></a>
+  <a target="_blank" href="https://www.jsdelivr.com/package/npm/@drincs/pixi-vn-rigby2d" rel="noopener noreferrer nofollow"><img alt="jsDelivr hits (npm)" src="https://img.shields.io/jsdelivr/npm/hm/@drincs/pixi-vn-rigby2d?logo=jsdeliver"></a>
+  <a href="https://www.npmjs.com/package/@drincs/pixi-vn-rigby2d" rel="noopener noreferrer nofollow"><img alt="NPM License" src="https://img.shields.io/npm/l/@drincs/pixi-vn-rigby2d"></a>
+  <a target="_blank" href="https://discord.gg/E95FZWakzp" rel="noopener noreferrer nofollow"><img alt="Discord" src="https://img.shields.io/discord/1263071210011496501?color=7289da&label=discord"></a>
+</p>
+
 `@drincs/pixi-vn-rigby2d` is a lightweight wrapper around [`@rigby2d/pixi-js`](https://www.npmjs.com/package/@rigby2d/pixi-js), designed to integrate **Rigby2D** skeletal animations into **Pixi’VN** projects.
 
 It provides the `Rigby` canvas component: a Rigby2D skeleton that behaves like any other Pixi’VN canvas element (positioning with `anchor`, `align` and `percentagePosition`, listeners, `canvas.add`), and that is saved and restored together with the game state.
@@ -80,3 +88,33 @@ With lazy loading (code-split routes, dynamically imported labels, a save loaded
 ```ts
 import "@drincs/pixi-vn-rigby2d";
 ```
+
+## Agent Skills
+
+Pixi’VN Rigby2D includes [Agent Skills](https://www.skills.sh/) for AI coding assistants,
+covering the TypeScript integration and Ink commands.
+
+**Codex**:
+
+```bash
+npx skills@latest add DRincs-Productions/pixi-vn-rigby2d@latest --skill '*' --agent codex -g -y
+```
+
+**Claude Code**:
+
+```bash
+npx skills@latest add DRincs-Productions/pixi-vn-rigby2d@latest --skill '*' --agent claude-code -g -y
+```
+
+**Other agents (Universal)**:
+
+```bash
+npx skills@latest add DRincs-Productions/pixi-vn-rigby2d@latest --skill '*' --agent universal -g -y
+```
+
+Available skills:
+
+- [pixi-vn-rigby2d](_media/SKILL.md) — installation, the required `main.ts` import,
+  loading skeletons, skins, animations on tracks, sequences and saved state.
+- [pixi-vn-rigby2d-ink](_media/SKILL-1.md) — registering and using the Rigby2D Ink commands,
+  including entrance/exit transitions.

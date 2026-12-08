@@ -6,7 +6,7 @@
 
 # Interface: RigbyOptions
 
-Defined in: [src/interfaces/RigbyOptions.ts:4](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyOptions.ts#L4)
+Defined in: [src/interfaces/RigbyOptions.ts:4](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyOptions.ts#L4)
 
 ## Extends
 
@@ -331,7 +331,7 @@ An animation to start playing.
 
 > **atlas**: `string`
 
-Defined in: [src/interfaces/RigbyOptions.ts:13](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyOptions.ts#L13)
+Defined in: [src/interfaces/RigbyOptions.ts:13](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyOptions.ts#L13)
 
 URL of the `.atlas` file. Its pages are loaded from the atlas's folder.
 
@@ -885,7 +885,7 @@ Container#isRenderGroup
 
 > `optional` **label?**: `string`
 
-Defined in: [src/interfaces/RigbyOptions.ts:17](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyOptions.ts#L17)
+Defined in: [src/interfaces/RigbyOptions.ts:17](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyOptions.ts#L17)
 
 The container's label.
 
@@ -2507,7 +2507,7 @@ Rounds vertex positions to whole pixels (false).
 
 > `optional` **scale?**: `number` \| `PointData`
 
-Defined in: [src/interfaces/RigbyOptions.ts:19](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyOptions.ts#L19)
+Defined in: [src/interfaces/RigbyOptions.ts:19](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyOptions.ts#L19)
 
 Scale of the skeleton (a number applies to both axes).
 
@@ -2539,7 +2539,7 @@ Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/co
 
 > **skeleton**: `string`
 
-Defined in: [src/interfaces/RigbyOptions.ts:11](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyOptions.ts#L11)
+Defined in: [src/interfaces/RigbyOptions.ts:11](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyOptions.ts#L11)
 
 URL of the skeleton file (`.skel` or `.json`). It must have been loaded with
 [Rigby.load](../classes/Rigby.md#load) (together with `atlas`) before the component is created.
@@ -2578,7 +2578,7 @@ new Container({ skew: { x: 0.1, y: 0.2 } }); // Skew by 0.1 radians on x and 0.2
 
 > `optional` **skin?**: `string` \| `null`
 
-Defined in: [src/interfaces/RigbyOptions.ts:15](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyOptions.ts#L15)
+Defined in: [src/interfaces/RigbyOptions.ts:15](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyOptions.ts#L15)
 
 The skin to use (`null`: the default skin).
 

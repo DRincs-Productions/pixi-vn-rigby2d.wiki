@@ -8,6 +8,6 @@
 
 > **TrackMemory** = `TrackSnapshot`
 
-Defined in: [src/interfaces/TrackMemory.ts:4](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/TrackMemory.ts#L4)
+Defined in: [src/interfaces/TrackMemory.ts:4](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/TrackMemory.ts#L4)
 
 What a track is playing, stored in a save: see `Rigby.snapshotTracks`.

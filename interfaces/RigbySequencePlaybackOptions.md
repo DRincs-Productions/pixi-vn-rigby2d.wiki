@@ -6,7 +6,7 @@
 
 # Interface: RigbySequencePlaybackOptions
 
-Defined in: [src/interfaces/RigbySequenceOptions.ts:17](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbySequenceOptions.ts#L17)
+Defined in: [src/interfaces/RigbySequenceOptions.ts:17](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbySequenceOptions.ts#L17)
 
 Serializable options of a whole [Rigby.playSequence](../classes/Rigby.md#playsequence): the timing of the sequence (`loop`,
 `loopDelay`, `delay`, `duration`, `alternate`, `playbackRate`, ...; times in seconds) plus the track
@@ -35,7 +35,7 @@ Defined in: node\_modules/.bun/animejs@5.0.1/node\_modules/animejs/dist/modules/
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/interfaces/RigbyTrackOptions.ts:13](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyTrackOptions.ts#L13)
+Defined in: [src/interfaces/RigbyTrackOptions.ts:13](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyTrackOptions.ts#L13)
 
 If true, the animation is stopped when the player continues to the next step.
 
@@ -181,7 +181,7 @@ Defined in: node\_modules/.bun/animejs@5.0.1/node\_modules/animejs/dist/modules/
 
 > `optional` **trackIndex?**: `number`
 
-Defined in: [src/interfaces/RigbyTrackOptions.ts:4](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyTrackOptions.ts#L4)
+Defined in: [src/interfaces/RigbyTrackOptions.ts:4](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyTrackOptions.ts#L4)
 
 The track to play the animation on.
 

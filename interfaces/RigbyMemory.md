@@ -6,7 +6,7 @@
 
 # Interface: RigbyMemory
 
-Defined in: [src/interfaces/RigbyMemory.ts:13](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyMemory.ts#L13)
+Defined in: [src/interfaces/RigbyMemory.ts:13](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyMemory.ts#L13)
 
 ## Extends
 
@@ -320,7 +320,7 @@ new Container({ angle: 90 }); // Rotate 90 degrees
 
 > **atlas**: `string`
 
-Defined in: [src/interfaces/RigbyOptions.ts:13](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyOptions.ts#L13)
+Defined in: [src/interfaces/RigbyOptions.ts:13](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyOptions.ts#L13)
 
 URL of the `.atlas` file. Its pages are loaded from the atlas's folder.
 
@@ -334,7 +334,7 @@ URL of the `.atlas` file. Its pages are loaded from the atlas's folder.
 
 > **autoUpdate**: `boolean`
 
-Defined in: [src/interfaces/RigbyMemory.ts:23](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyMemory.ts#L23)
+Defined in: [src/interfaces/RigbyMemory.ts:23](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyMemory.ts#L23)
 
 Whether it advances with the ticker by itself (true).
 
@@ -591,7 +591,7 @@ null
 
 > **currentSkin**: `string` \| `null`
 
-Defined in: [src/interfaces/RigbyMemory.ts:24](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyMemory.ts#L24)
+Defined in: [src/interfaces/RigbyMemory.ts:24](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyMemory.ts#L24)
 
 ***
 
@@ -2405,7 +2405,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **physicsMovement**: `number`
 
-Defined in: [src/interfaces/RigbyMemory.ts:21](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyMemory.ts#L21)
+Defined in: [src/interfaces/RigbyMemory.ts:21](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyMemory.ts#L21)
 
 How strongly moving the object drives physics (0 = only the animation does).
 
@@ -2552,7 +2552,7 @@ new Container({ rotation: Math.PI / 2 }); // Rotate 90 degrees
 
 > **roundPixels**: `boolean`
 
-Defined in: [src/interfaces/RigbyMemory.ts:22](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyMemory.ts#L22)
+Defined in: [src/interfaces/RigbyMemory.ts:22](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyMemory.ts#L22)
 
 Rounds vertex positions to whole pixels (false).
 
@@ -2566,7 +2566,7 @@ Rounds vertex positions to whole pixels (false).
 
 > `optional` **scale?**: `number` \| `PointData`
 
-Defined in: [src/interfaces/RigbyMemory.ts:19](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyMemory.ts#L19)
+Defined in: [src/interfaces/RigbyMemory.ts:19](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyMemory.ts#L19)
 
 ***
 
@@ -2574,7 +2574,7 @@ Defined in: [src/interfaces/RigbyMemory.ts:19](https://github.com/DRincs-Product
 
 > **sequenceTimelines**: `object`
 
-Defined in: [src/interfaces/RigbyMemory.ts:26](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyMemory.ts#L26)
+Defined in: [src/interfaces/RigbyMemory.ts:26](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyMemory.ts#L26)
 
 #### Index Signature
 
@@ -2608,7 +2608,7 @@ Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/co
 
 > **skeleton**: `string`
 
-Defined in: [src/interfaces/RigbyOptions.ts:11](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyOptions.ts#L11)
+Defined in: [src/interfaces/RigbyOptions.ts:11](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyOptions.ts#L11)
 
 URL of the skeleton file (`.skel` or `.json`). It must have been loaded with
 [Rigby.load](../classes/Rigby.md#load) (together with `atlas`) before the component is created.
@@ -2742,7 +2742,7 @@ sprite.tabIndex = 1;
 
 > **timeScale**: `number`
 
-Defined in: [src/interfaces/RigbyMemory.ts:20](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyMemory.ts#L20)
+Defined in: [src/interfaces/RigbyMemory.ts:20](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyMemory.ts#L20)
 
 Speed of the skeleton's animations (1).
 
@@ -2792,7 +2792,7 @@ new Container({ tint: 'rgb(0,0,255)' }); // Blue tint
 
 > **tracks**: `TrackSnapshot`[]
 
-Defined in: [src/interfaces/RigbyMemory.ts:25](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyMemory.ts#L25)
+Defined in: [src/interfaces/RigbyMemory.ts:25](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyMemory.ts#L25)
 
 ***
 

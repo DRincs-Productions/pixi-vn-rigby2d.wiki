@@ -6,7 +6,7 @@
 
 # Interface: RigbySequenceOptions
 
-Defined in: [src/interfaces/RigbySequenceOptions.ts:5](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbySequenceOptions.ts#L5)
+Defined in: [src/interfaces/RigbySequenceOptions.ts:5](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbySequenceOptions.ts#L5)
 
 Options of one entry of [Rigby.playSequence](../classes/Rigby.md#playsequence). All times are in seconds.
 
@@ -20,7 +20,7 @@ Options of one entry of [Rigby.playSequence](../classes/Rigby.md#playsequence). 
 
 > `optional` **delay?**: `number`
 
-Defined in: [src/interfaces/RigbySequenceOptions.ts:9](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbySequenceOptions.ts#L9)
+Defined in: [src/interfaces/RigbySequenceOptions.ts:9](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbySequenceOptions.ts#L9)
 
 Delay in seconds before the animation starts.
 
@@ -30,7 +30,7 @@ Delay in seconds before the animation starts.
 
 > `optional` **duration?**: `number`
 
-Defined in: [src/interfaces/RigbySequenceOptions.ts:7](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbySequenceOptions.ts#L7)
+Defined in: [src/interfaces/RigbySequenceOptions.ts:7](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbySequenceOptions.ts#L7)
 
 How long this entry plays, in seconds. Defaults to the animation length.
 
@@ -40,7 +40,7 @@ How long this entry plays, in seconds. Defaults to the animation length.
 
 > `optional` **loop?**: `boolean`
 
-Defined in: [src/interfaces/RigbyTrackOptions.ts:6](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyTrackOptions.ts#L6)
+Defined in: [src/interfaces/RigbyTrackOptions.ts:6](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyTrackOptions.ts#L6)
 
 Whether the animation loops until another one replaces it.
 
@@ -54,7 +54,7 @@ Whether the animation loops until another one replaces it.
 
 > `optional` **mix?**: `number`
 
-Defined in: [src/interfaces/RigbyTrackOptions.ts:8](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/interfaces/RigbyTrackOptions.ts#L8)
+Defined in: [src/interfaces/RigbyTrackOptions.ts:8](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/interfaces/RigbyTrackOptions.ts#L8)
 
 Crossfade in seconds from the previous animation on the track.
 

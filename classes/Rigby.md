@@ -6,7 +6,7 @@
 
 # Class: Rigby
 
-Defined in: [src/components/Rigby.ts:65](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L65)
+Defined in: [src/components/Rigby.ts:65](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L65)
 
 Rigby2D skeleton component for Pixi’VN: plays skeletal animations exported from the Rigby2D editor,
 with the position, anchor, listener and save/load features of the other Pixi’VN canvas components.
@@ -47,7 +47,7 @@ canvas.add("hero", hero);
 
 > **new Rigby**(`options`): `Rigby`
 
-Defined in: [src/components/Rigby.ts:90](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L90)
+Defined in: [src/components/Rigby.ts:90](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L90)
 
 #### Parameters
 
@@ -490,7 +490,7 @@ Defined in: node\_modules/.bun/@rigby2d+pixi-js@0.6.2+b331c2047d30fd47/node\_mod
 
 > `readonly` **atlasUrl**: `string`
 
-Defined in: [src/components/Rigby.ts:139](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L139)
+Defined in: [src/components/Rigby.ts:139](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L139)
 
 The atlas URL this component was created with.
 
@@ -1562,7 +1562,7 @@ null
 
 > `readonly` **onEventsHandlers**: `OnEventsHandlers` = `{}`
 
-Defined in: [src/components/Rigby.ts:410](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L410)
+Defined in: [src/components/Rigby.ts:410](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L410)
 
 The registered event handlers for this component, used by [setMemory](#setmemory)/[memory](#memory) to
 persist and restore listeners added via [on](#on).
@@ -2906,7 +2906,7 @@ How strongly moving the object drives physics (0 = only the animation does).
 
 > `readonly` **pixivnId**: `string` = `CANVAS_RIGBY_ID`
 
-Defined in: [src/components/Rigby.ts:135](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L135)
+Defined in: [src/components/Rigby.ts:135](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L135)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -2992,7 +2992,7 @@ The skeleton data.
 
 > `readonly` **skeletonUrl**: `string`
 
-Defined in: [src/components/Rigby.ts:137](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L137)
+Defined in: [src/components/Rigby.ts:137](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L137)
 
 The skeleton URL this component was created with.
 
@@ -3277,7 +3277,7 @@ foreground.zIndex = 2;
 
 > **get** **align**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/components/Rigby.ts:478](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L478)
+Defined in: [src/components/Rigby.ts:478](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L478)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3295,7 +3295,7 @@ For example:
 
 > **set** **align**(`value`): `void`
 
-Defined in: [src/components/Rigby.ts:466](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L466)
+Defined in: [src/components/Rigby.ts:466](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L466)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3389,7 +3389,7 @@ Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/co
 
 > **get** **anchor**(): `PointData`
 
-Defined in: [src/components/Rigby.ts:438](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L438)
+Defined in: [src/components/Rigby.ts:438](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L438)
 
 The anchor sets the origin point of the imageContainer. The default value is taken from the Texture
 and passed to the constructor.
@@ -3419,7 +3419,7 @@ imageContainer.anchor = 0.5;
 
 > **set** **anchor**(`value`): `void`
 
-Defined in: [src/components/Rigby.ts:443](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L443)
+Defined in: [src/components/Rigby.ts:443](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L443)
 
 The anchor sets the origin point of the imageContainer. The default value is taken from the Texture
 and passed to the constructor.
@@ -3767,7 +3767,7 @@ Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/co
 
 > **get** **memory**(): [`RigbyMemory`](../interfaces/RigbyMemory.md)
 
-Defined in: [src/components/Rigby.ts:151](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L151)
+Defined in: [src/components/Rigby.ts:151](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L151)
 
 This method return the memory of the canvas element.
 
@@ -3841,7 +3841,7 @@ Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/co
 
 > **get** **percentagePosition**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/components/Rigby.ts:553](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L553)
+Defined in: [src/components/Rigby.ts:549](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L549)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3859,7 +3859,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentagePosition**(`value`): `void`
 
-Defined in: [src/components/Rigby.ts:541](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L541)
+Defined in: [src/components/Rigby.ts:537](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L537)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3891,7 +3891,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageX**(): `number`
 
-Defined in: [src/components/Rigby.ts:567](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L567)
+Defined in: [src/components/Rigby.ts:563](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L563)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3909,7 +3909,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageX**(`_value`): `void`
 
-Defined in: [src/components/Rigby.ts:559](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L559)
+Defined in: [src/components/Rigby.ts:555](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L555)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3941,7 +3941,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageY**(): `number`
 
-Defined in: [src/components/Rigby.ts:578](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L578)
+Defined in: [src/components/Rigby.ts:574](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L574)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3959,7 +3959,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageY**(`_value`): `void`
 
-Defined in: [src/components/Rigby.ts:570](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L570)
+Defined in: [src/components/Rigby.ts:566](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L566)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3991,7 +3991,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **pivot**(): `ObservablePoint`
 
-Defined in: [src/components/Rigby.ts:456](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L456)
+Defined in: [src/components/Rigby.ts:456](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L456)
 
 The center of rotation, scaling, and skewing for this display object in its local space.
 The `position` is the projection of `pivot` in the parent's local space.
@@ -4018,7 +4018,7 @@ container.rotation = Math.PI; // Rotates around center
 
 > **set** **pivot**(`value`): `void`
 
-Defined in: [src/components/Rigby.ts:459](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L459)
+Defined in: [src/components/Rigby.ts:459](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L459)
 
 The center of rotation, scaling, and skewing for this display object in its local space.
 The `position` is the projection of `pivot` in the parent's local space.
@@ -4059,7 +4059,7 @@ container.rotation = Math.PI; // Rotates around center
 
 > **get** **position**(): `ObservablePoint`
 
-Defined in: [src/components/Rigby.ts:652](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L652)
+Defined in: [src/components/Rigby.ts:648](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L648)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -4085,7 +4085,7 @@ container.position = { x: 50, y: 75 };
 
 > **set** **position**(`value`): `void`
 
-Defined in: [src/components/Rigby.ts:655](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L655)
+Defined in: [src/components/Rigby.ts:651](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L651)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -4125,7 +4125,7 @@ container.position = { x: 50, y: 75 };
 
 > **get** **positionInfo**(): `object`
 
-Defined in: [src/components/Rigby.ts:589](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L589)
+Defined in: [src/components/Rigby.ts:585](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L585)
 
 ##### Returns
 
@@ -4147,7 +4147,7 @@ Defined in: [src/components/Rigby.ts:589](https://github.com/DRincs-Productions/
 
 > **set** **positionInfo**(`value`): `void`
 
-Defined in: [src/components/Rigby.ts:601](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L601)
+Defined in: [src/components/Rigby.ts:597](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L597)
 
 ##### Parameters
 
@@ -4181,7 +4181,7 @@ Defined in: [src/components/Rigby.ts:601](https://github.com/DRincs-Productions/
 
 > **get** **positionType**(): `"align"` \| `"pixel"` \| `"percentage"`
 
-Defined in: [src/components/Rigby.ts:581](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L581)
+Defined in: [src/components/Rigby.ts:577](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L577)
 
 ##### Returns
 
@@ -4639,7 +4639,7 @@ console.log(`World position: (${worldPos.tx}, ${worldPos.ty})`);
 
 > **get** **x**(): `number`
 
-Defined in: [src/components/Rigby.ts:660](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L660)
+Defined in: [src/components/Rigby.ts:656](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L656)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -4660,7 +4660,7 @@ container.x = 100;
 
 > **set** **x**(`value`): `void`
 
-Defined in: [src/components/Rigby.ts:663](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L663)
+Defined in: [src/components/Rigby.ts:659](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L659)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -4695,7 +4695,7 @@ container.x = 100;
 
 > **get** **xAlign**(): `number`
 
-Defined in: [src/components/Rigby.ts:508](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L508)
+Defined in: [src/components/Rigby.ts:506](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L506)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4713,7 +4713,7 @@ For example:
 
 > **set** **xAlign**(`value`): `void`
 
-Defined in: [src/components/Rigby.ts:500](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L500)
+Defined in: [src/components/Rigby.ts:498](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L498)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4745,7 +4745,7 @@ For example:
 
 > **get** **y**(): `number`
 
-Defined in: [src/components/Rigby.ts:668](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L668)
+Defined in: [src/components/Rigby.ts:664](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L664)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -4766,7 +4766,7 @@ container.y = 200;
 
 > **set** **y**(`value`): `void`
 
-Defined in: [src/components/Rigby.ts:671](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L671)
+Defined in: [src/components/Rigby.ts:667](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L667)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -4801,7 +4801,7 @@ container.y = 200;
 
 > **get** **yAlign**(): `number`
 
-Defined in: [src/components/Rigby.ts:528](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L528)
+Defined in: [src/components/Rigby.ts:525](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L525)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4819,7 +4819,7 @@ For example:
 
 > **set** **yAlign**(`value`): `void`
 
-Defined in: [src/components/Rigby.ts:520](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L520)
+Defined in: [src/components/Rigby.ts:517](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L517)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4890,7 +4890,7 @@ The current render layer being processed.
 
 > **addAnimation**(`animationName`, `options?`): `TrackEntry` \| `null` \| `undefined`
 
-Defined in: [src/components/Rigby.ts:252](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L252)
+Defined in: [src/components/Rigby.ts:252](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L252)
 
 Queues an animation to play on a track after the current one ends. Use [setAnimation](#setanimation)
 instead to replace the track's current animation immediately.
@@ -5304,7 +5304,7 @@ Where bone `name` is, in this object's coordinates, or `null` without that bone.
 
 > **clearTrack**(`trackIndex`): `void`
 
-Defined in: [src/components/Rigby.ts:387](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L387)
+Defined in: [src/components/Rigby.ts:387](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L387)
 
 Removes the animations of a single track, stopping its running [playSequence](#playsequence) timeline (if
 any).
@@ -5327,7 +5327,7 @@ The track to clear.
 
 > **clearTracks**(): `void`
 
-Defined in: [src/components/Rigby.ts:375](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L375)
+Defined in: [src/components/Rigby.ts:375](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L375)
 
 Stops every animation, including any running [playSequence](#playsequence) timeline, and returns the
 skeleton to its setup pose.
@@ -6466,7 +6466,7 @@ Defined in: node\_modules/.bun/eventemitter3@5.0.4/node\_modules/eventemitter3/i
 
 > **on**\<`T`\>(`event`, `fn`, `context?`): `this`
 
-Defined in: [src/components/Rigby.ts:411](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L411)
+Defined in: [src/components/Rigby.ts:411](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L411)
 
 Add a listener for a given event.
 
@@ -6582,7 +6582,7 @@ Plays `name` on `track`, crossfading over `mix` seconds. Returns the track entry
 
 > **playSequence**(`sequence`, `options?`): `Timeline`
 
-Defined in: [src/components/Rigby.ts:285](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L285)
+Defined in: [src/components/Rigby.ts:285](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L285)
 
 Plays a sequence of animations on a track, one after another, driven by an Anime.js timeline. Any
 animation on the track is cleared first. The sequence is tracked until it completes, at which
@@ -6663,7 +6663,7 @@ Plays `name` after the current animation on `track`. Returns the queued entry (n
 
 > `protected` **reloadAnchor**(): `void`
 
-Defined in: [src/components/Rigby.ts:451](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L451)
+Defined in: [src/components/Rigby.ts:451](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L451)
 
 #### Returns
 
@@ -6675,7 +6675,7 @@ Defined in: [src/components/Rigby.ts:451](https://github.com/DRincs-Productions/
 
 > `protected` **reloadPosition**(): `void`
 
-Defined in: [src/components/Rigby.ts:615](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L615)
+Defined in: [src/components/Rigby.ts:611](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L611)
 
 Re-applies whichever positioning mode is active ([align](#align) or [percentagePosition](#percentageposition)) onto
 the underlying pixel [x](#x)/[y](#y), e.g. after the skeleton's size, scale or angle changes.
@@ -7242,7 +7242,7 @@ readonly `TrackSnapshot`[]
 
 > **setAnimation**(`animationName`, `options?`): `TrackEntry` \| `null` \| `undefined`
 
-Defined in: [src/components/Rigby.ts:236](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L236)
+Defined in: [src/components/Rigby.ts:236](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L236)
 
 Sets the current animation on a track, replacing whatever is playing on it. Use
 [addAnimation](#addanimation) instead to queue an animation after the current one.
@@ -7447,7 +7447,7 @@ sprite.setMask({ mask: null });
 
 > **setMemory**(`memory`): `Promise`\<`void`\>
 
-Defined in: [src/components/Rigby.ts:211](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L211)
+Defined in: [src/components/Rigby.ts:211](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L211)
 
 This method set the memory of the canvas element.
 
@@ -7518,7 +7518,7 @@ container.setSize(100); // Sets both width and height to 100
 
 > **setSkin**(`skinName`): `this`
 
-Defined in: [src/components/Rigby.ts:396](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L396)
+Defined in: [src/components/Rigby.ts:396](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L396)
 
 Sets the skin. An unknown skin is logged via logger.error rather than thrown.
 
@@ -7905,7 +7905,7 @@ button.updateTransform({
 
 > `static` **load**(`skeleton`, `atlas`): `Promise`\<`RigbyData`\>
 
-Defined in: [src/components/Rigby.ts:79](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/9aebc21da00ea683e103ad496a82aff16d5b4c2a/src/components/Rigby.ts#L79)
+Defined in: [src/components/Rigby.ts:79](https://github.com/DRincs-Productions/pixi-vn-rigby2d/blob/b0c621539f948632eaf711f77499b3ae78714bcb/src/components/Rigby.ts#L79)
 
 Loads a skeleton, its atlas and the atlas pages. Call it (and wait for it) before creating a
 Rigby with the same `skeleton` and `atlas`. Loading the same pair again is free.
